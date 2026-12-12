@@ -1,0 +1,45 @@
+run: C:\Users\hthakkar\Desktop\Hardware\spi-fir-asic\runs\explore
+--- area / utilization
+  design__die__area                                       49071.2
+  design__core__area                                      41852.6
+  design__instance__count                                 7914
+  design__instance__count__stdcell                        2727
+  design__instance__area__stdcell                         24578.6
+  design__instance__utilization                           0.587265
+  design__instance__count__class:sequential_cell          268
+  design__instance__count__class:multi_input_combinational_cell 1376
+--- timing (worst setup / hold slack per corner, ns)
+  max_ff_n40C_1v95       setup WS 13.27108238643334   TNS          0   hold WS 0.10971385221976332
+  max_ss_100C_1v60       setup WS -0.9099903310674051   TNS -5.848285576903542   hold WS 0.8255923955937912
+  max_tt_025C_1v80       setup WS 9.295302568534346   TNS          0   hold WS 0.30461978246511484
+  min_ff_n40C_1v95       setup WS 13.448965877183351   TNS          0   hold WS 0.10579104558475948
+  min_ss_100C_1v60       setup WS -0.5117044710569846   TNS -2.6300313782342326   hold WS 0.8178293829191516
+  min_tt_025C_1v80       setup WS 9.542394700061584   TNS          0   hold WS 0.30022996050159434
+  nom_ff_n40C_1v95       setup WS 13.36606596567923   TNS          0   hold WS 0.10765544316274127
+  nom_ss_100C_1v60       setup WS -0.6927347780369902   TNS -4.095328636571702   hold WS 0.8217419199908873
+  nom_tt_025C_1v80       setup WS 9.42504323486136   TNS          0   hold WS 0.30233200132471816
+  timing__setup__ws                                       -0.9099903310674051
+  timing__hold__ws                                        0.10579104558475948
+  timing__setup_vio__count                                24
+  timing__hold_vio__count                                 0
+  clock__skew__worst_setup                                0.28819120128244086
+  design__max_slew_violation__count                       351
+  design__max_cap_violation__count                        0
+  design__max_fanout_violation__count                     10
+--- power (W)
+  power__total                                            0.022186405956745148
+  power__internal__total                                  0.010623895563185215
+  power__switching__total                                 0.011562466621398926
+  power__leakage__total                                   4.5451560737319596e-08
+--- physical verification
+  magic__drc_error__count                                 0
+  klayout__drc_error__count                               0
+  design__lvs_error__count                                0
+  design__lvs_device_difference__count                    0
+  design__lvs_net_difference__count                       0
+  design__xor_difference__count                           0
+  route__drc_errors                                       0
+  antenna__violating__nets                                0
+  antenna__violating__pins                                0
+  route__wirelength                                       49781
+  design__power_grid_violation__count                     0
